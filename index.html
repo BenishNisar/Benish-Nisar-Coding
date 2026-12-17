@@ -359,6 +359,82 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     @media(max-width:760px){.brand img{width:178px}.main-nav.open>a{font-size:20px}.hero{padding-top:36px}.hero-kicker{font-size:11px}.hero-intro{font-size:15px}.hero-banner{margin-top:26px;padding:24px 22px;border-radius:18px}.hero-banner h3{font-size:24px}.hero-banner-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-banner-grid span{min-height:58px;font-size:12px}.hero-service-strip span{font-size:11px;min-height:34px}.hero-stat strong{font-size:36px}.hero-stat span{font-size:11px}.section-head h2,.section-title{font-size:clamp(2.55rem,8vw,3.2rem)}.section-head>p,.stories-copy>p,.about-copy>p,.contact-copy>p,.project-info>p,.service-card p{font-size:14px}.project-title h3{font-size:24px}.service-card h3{font-size:24px}.collaboration-copy h3{font-size:28px}.creator-stat>strong{font-size:50px}.toolkit{grid-template-columns:1fr}.toolkit-list li{font-size:12px}.toolkit-list img{width:30px;height:30px}.footer-logo img{width:185px}}
     @media(max-width:560px){html{font-size:15px}.hero h1{font-size:clamp(2.85rem,11vw,3.7rem);max-width:11.5ch}.hero-intro{font-size:14px;line-height:1.85}.hero .btn,.hero .text-link{font-size:13px}.hero-meta{font-size:11px}.hero-banner{padding:22px 18px;gap:18px}.hero-banner h3{font-size:21px}.hero-banner p{font-size:13px}.hero-banner-grid{grid-template-columns:1fr 1fr;gap:10px}.hero-banner-grid span{min-height:52px;padding:10px;font-size:11px}.hero-service-strip{gap:8px}.hero-service-strip span{padding:0 12px;font-size:10px}.services-grid.expanded-services{grid-template-columns:1fr}.service-card h3{font-size:22px}.service-card p,.story-detail p,.collaboration-copy>p{font-size:13px}.creator-stat>span,.creator-stat>a,.creator-stat small{font-size:12px}.toolkit-list li{font-size:11px}.toolkit-list img{width:28px;height:28px}.footer-brand>p,.footer-links a,.footer-contact p,.footer-bottom{font-size:12px}}
 
+
+    /* Featured collaborations — isolated editorial showcase */
+    #collaborations .collab-showcase-head{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.65fr);align-items:end;gap:24px 48px;margin-bottom:36px}
+    #collaborations .collab-showcase-head h2{font-size:clamp(38px,4.25vw,64px);line-height:1.05;margin-top:16px;letter-spacing:-.045em}
+    #collaborations .collab-showcase-intro{font-size:16px;line-height:1.8;max-width:35ch}
+    #collaborations .collab-showcase-list{display:grid;gap:24px}
+    #collaborations .collab-showcase-project{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:center;gap:clamp(26px,5vw,76px);padding:clamp(24px,4.5vw,64px);border-radius:12px;border:1px solid var(--line);min-width:0}
+    #collaborations .collab-showcase-primary{background:var(--ink);border-color:var(--ink);border-top:4px solid var(--wine);color:var(--paper)}
+    #collaborations .collab-showcase-secondary{background:#fffdfa;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+    #collaborations .collab-showcase-secondary .collab-showcase-media{grid-column:2;grid-row:1}
+    #collaborations .collab-showcase-secondary .collab-showcase-copy{grid-column:1;grid-row:1}
+    #collaborations .collab-showcase-media{display:grid;justify-items:center;align-content:center;gap:12px;min-width:0;width:100%;max-width:400px;margin-inline:auto}
+    #collaborations .collab-showcase-cover{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;text-align:left;aspect-ratio:9/16;width:min(100%,286px);min-width:0;padding:clamp(20px,3vw,32px);color:var(--paper);background:#652438;border:1px solid #b56b7c;border-radius:8px;transition:border-color .2s,background-color .2s;overflow-wrap:anywhere}
+    #collaborations .collab-showcase-cover:hover{background:#742c43;border-color:#f0bbc7}
+    #collaborations .collab-showcase-secondary .collab-showcase-cover{background:#eee5dd;color:var(--wine-dark);border-color:#d6c8bd}
+    #collaborations .collab-showcase-secondary .collab-showcase-cover:hover{background:#e8dbd3;border-color:var(--wine)}
+    #collaborations .collab-showcase-cover-line{display:block;width:36px;height:2px;background:currentColor;opacity:.8}
+    #collaborations .collab-showcase-cover-title{display:block;font:400 clamp(39px,4vw,57px)/.98 var(--serif);letter-spacing:-.025em;max-width:100%}
+    #collaborations .collab-showcase-cover-action{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:750;line-height:1.4;padding-top:14px;border-top:1px solid currentColor;width:100%}
+    #collaborations .collab-showcase-cover-action .arrow{margin-left:auto}
+    #collaborations .collab-showcase-copy{min-width:0}
+    #collaborations .collab-showcase-copy h3{font-size:clamp(34px,4vw,57px);line-height:1.06;letter-spacing:-.045em;overflow-wrap:anywhere}
+    #collaborations .collab-showcase-primary .collab-showcase-copy h3{font-size:clamp(40px,5vw,74px)}
+    #collaborations .collab-showcase-label{margin-top:14px;font-size:14px;line-height:1.55;font-weight:750;color:var(--wine)}
+    #collaborations .collab-showcase-description{margin-top:22px;font-size:16px;line-height:1.8;max-width:50ch;color:var(--muted)}
+    #collaborations .collab-showcase-primary .collab-showcase-label{color:#e5aabd}
+    #collaborations .collab-showcase-primary .collab-showcase-description{color:#e0d9d3}
+    #collaborations .collab-showcase-role{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 16px;margin:26px 0 28px;padding:17px 0;border-block:1px solid var(--line);font-size:15px;line-height:1.5}
+    #collaborations .collab-showcase-primary .collab-showcase-role{border-color:#544b49}
+    #collaborations .collab-showcase-role dt{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+    #collaborations .collab-showcase-primary .collab-showcase-role dt{color:#d4c5c1}
+    #collaborations .collab-showcase-role dd{font-weight:700;margin:0}
+    #collaborations .collab-showcase-watch{min-height:52px;max-width:100%;font-size:14px;gap:16px;padding:14px 20px;justify-content:space-between}
+    #collaborations .collab-showcase-load{border:1px solid currentColor;border-radius:5px;background:transparent;color:var(--wine-dark);font-size:13px;font-weight:750;line-height:1.4;padding:10px 14px;min-height:44px;max-width:100%;transition:background-color .2s,color .2s}
+    #collaborations .collab-showcase-primary .collab-showcase-load{color:#f3e2e6}
+    #collaborations .collab-showcase-load:hover{background:var(--wine-dark);color:#fff}
+    #collaborations .collab-showcase-load:disabled{opacity:.75}
+    #collaborations .collab-showcase-status{font-size:13px;line-height:1.55;text-align:center;max-width:35ch;color:var(--muted)}
+    #collaborations .collab-showcase-primary .collab-showcase-status{color:#e0d9d3}
+    #collaborations .collab-showcase-embed{width:100%;min-width:0;max-width:100%;color:var(--ink)}
+    #collaborations .collab-showcase-embed .instagram-media{width:100%!important;max-width:100%!important;min-width:0!important;margin:0!important}
+    #collaborations .collab-showcase-embed iframe{display:block;width:100%!important;max-width:100%!important;min-width:0!important;margin:0!important;border:0;border-radius:4px}
+    #collaborations .collab-showcase-embed blockquote a{display:flex;min-height:44px;align-items:center;justify-content:center;text-align:center;background:white;color:var(--wine-dark);padding:16px;font-weight:700;border-radius:5px}
+    #collaborations .collab-showcase-primary :focus-visible{outline-color:#efb6c3}
+    #collaborations .collab-showcase-farhana{margin-top:0;min-width:0}
+    #collaborations .collab-showcase-farhana .collaboration-copy,#collaborations .collab-showcase-farhana .creator-stat{min-width:0;overflow-wrap:anywhere}
+    @media(max-width:900px){
+      #collaborations .collab-showcase-head{grid-template-columns:1fr;gap:18px}
+      #collaborations .collab-showcase-intro{max-width:56ch}
+      #collaborations .collab-showcase-project{grid-template-columns:minmax(0,1fr);gap:32px;padding:clamp(24px,5vw,48px)}
+      #collaborations .collab-showcase-secondary .collab-showcase-media,#collaborations .collab-showcase-secondary .collab-showcase-copy{grid-column:auto;grid-row:auto}
+    }
+    @media(max-width:560px){
+      #collaborations .collab-showcase-head{margin-bottom:26px}
+      #collaborations .collab-showcase-head h2{font-size:clamp(34px,8.9vw,45px)}
+      #collaborations .collab-showcase-list{gap:18px}
+      #collaborations .collab-showcase-project{gap:24px;padding:20px}
+      #collaborations .collab-showcase-cover{width:min(100%,250px);padding:22px}
+      #collaborations .collab-showcase-cover-title{font-size:clamp(35px,10vw,45px)}
+      #collaborations .collab-showcase-copy h3{font-size:clamp(31px,8.5vw,42px)}
+      #collaborations .collab-showcase-primary .collab-showcase-copy h3{font-size:clamp(37px,10vw,48px)}
+      #collaborations .collab-showcase-description{margin-top:16px}
+      #collaborations .collab-showcase-role{margin-block:20px}
+      #collaborations .collab-showcase-watch{width:100%}
+      #collaborations .collab-showcase-farhana{padding:22px;grid-template-columns:1fr;gap:16px}
+      #collaborations .collab-showcase-farhana .collaboration-copy,#collaborations .collab-showcase-farhana .creator-stat{grid-column:1}
+      #collaborations .collab-showcase-farhana .collaboration-copy>p{font-size:15px}
+      #collaborations .collab-showcase-farhana .creator-stat{grid-template-columns:1fr;gap:6px}
+      #collaborations .collab-showcase-farhana .creator-stat>strong{grid-row:auto;font-size:42px}
+      #collaborations .collab-showcase-farhana .creator-stat>a{min-height:44px}
+    }
+    @media(prefers-reduced-motion:reduce){
+      #collaborations .collab-showcase-project *,#collaborations .collab-showcase-project *::before,#collaborations .collab-showcase-project *::after{transition:none!important;animation:none!important}
+      #collaborations .collab-showcase-project .btn:hover{transform:none}
+    }
+
   </style>
 </head>
 <body>
@@ -482,10 +558,59 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     </section>
 
     <section class="section collaboration-wrap" id="collaborations" aria-labelledby="collaboration-title">
-      <div class="wrap collaboration">
-        <img class="collaboration-portrait" src="https://faithful-fables.vercel.app/assets/img/logo.jpeg" alt="Faithful Fables brand portrait" width="1254" height="1254" loading="lazy">
-        <div class="collaboration-copy"><p class="eyebrow">Website &amp; creative collaboration</p><h3 id="collaboration-title">Farhana × Faithful Fables</h3><p>I designed and developed Farhana’s Faithful Fables website. Our collaboration also extends into AI video and visual storytelling, showing how I work across both web and creative content.</p><a class="text-link" href="https://faithful-fables.vercel.app/" target="_blank" rel="noopener noreferrer">Explore the website <span class="arrow" aria-hidden="true">↗</span></a></div>
-        <div class="creator-stat"><strong>68.6K</strong><span>Farhana’s TikTok followers</span><a href="https://www.tiktok.com/@farhfaithfulfables" target="_blank" rel="noopener noreferrer">@farhfaithfulfables ↗</a><small>Creator audience figure · Updated 15 Dec 2026.<br>Follower counts can change.</small></div>
+      <div class="wrap">
+        <header class="collab-showcase-head">
+          <div>
+            <p class="section-topline">Featured Collaborations</p>
+            <h2 id="collaboration-title">Stories That Connect.<br><span class="serif accent">Collaborations That Matter.</span></h2>
+          </div>
+          <p class="collab-showcase-intro">Selected video projects and creative collaborations from my work as a developer, creator and storyteller.</p>
+        </header>
+        <div class="collab-showcase-list">
+          <article class="collab-showcase-project collab-showcase-primary" aria-labelledby="mission-gaza-title">
+            <div class="collab-showcase-media" data-collab-reel="https://www.instagram.com/reel/Dg-M46wIP8k/">
+              <a class="collab-showcase-cover" href="https://www.instagram.com/reel/Dg-M46wIP8k/" target="_blank" rel="noopener noreferrer" aria-label="View original reel: Mission Gaza on Instagram (opens in a new tab)">
+                <span class="collab-showcase-cover-line" aria-hidden="true"></span>
+                <span class="collab-showcase-cover-title">Mission Gaza</span>
+                <span class="collab-showcase-cover-action">View original reel <span class="arrow" aria-hidden="true">↗</span></span>
+              </a>
+              <div class="collab-showcase-embed" id="mission-gaza-embed" hidden></div>
+              <button type="button" class="collab-showcase-load" aria-controls="mission-gaza-embed" aria-expanded="false" aria-label="Load Instagram embed for Mission Gaza" hidden>Load Instagram embed</button>
+              <p class="collab-showcase-status" role="status" aria-live="polite" hidden></p>
+            </div>
+            <div class="collab-showcase-copy">
+              <h3 id="mission-gaza-title">Mission Gaza</h3>
+              <p class="collab-showcase-label">Video Collaboration · Mushtaq Ahmad</p>
+              <p class="collab-showcase-description">I created this Mission Gaza video, which was shared on Mushtaq Ahmad’s Instagram page through a collaboration post. A meaningful project that reflects my commitment to telling stories about causes I care about.</p>
+              <dl class="collab-showcase-role"><dt>My role</dt><dd>Video Creation</dd></dl>
+              <a class="btn btn-light collab-showcase-watch" href="https://www.instagram.com/reel/Dg-M46wIP8k/" target="_blank" rel="noopener noreferrer" aria-label="Watch Mission Gaza on Instagram (opens in a new tab)">Watch on Instagram <span class="arrow" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="collab-showcase-project collab-showcase-secondary" aria-labelledby="startupkashmir-title">
+            <div class="collab-showcase-media" data-collab-reel="https://www.instagram.com/reel/DeSO49bIZGd/">
+              <a class="collab-showcase-cover" href="https://www.instagram.com/reel/DeSO49bIZGd/" target="_blank" rel="noopener noreferrer" aria-label="View original reel: StartupKashmir on Instagram (opens in a new tab)">
+                <span class="collab-showcase-cover-line" aria-hidden="true"></span>
+                <span class="collab-showcase-cover-title">Startup<wbr>Kashmir</span>
+                <span class="collab-showcase-cover-action">View original reel <span class="arrow" aria-hidden="true">↗</span></span>
+              </a>
+              <div class="collab-showcase-embed" id="startupkashmir-embed" hidden></div>
+              <button type="button" class="collab-showcase-load" aria-controls="startupkashmir-embed" aria-expanded="false" aria-label="Load Instagram embed for StartupKashmir" hidden>Load Instagram embed</button>
+              <p class="collab-showcase-status" role="status" aria-live="polite" hidden></p>
+            </div>
+            <div class="collab-showcase-copy">
+              <h3 id="startupkashmir-title">Startup<wbr>Kashmir</h3>
+              <p class="collab-showcase-label">Creative Video Collaboration</p>
+              <p class="collab-showcase-description">A video I created as part of my collaboration with StartupKashmir, connected to my creative work through Kashmir Stories.</p>
+              <dl class="collab-showcase-role"><dt>My role</dt><dd>Video Creation</dd></dl>
+              <a class="btn collab-showcase-watch" href="https://www.instagram.com/reel/DeSO49bIZGd/" target="_blank" rel="noopener noreferrer" aria-label="Watch StartupKashmir on Instagram (opens in a new tab)">Watch on Instagram <span class="arrow" aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="collaboration collab-showcase-farhana" aria-labelledby="farhana-collaboration-title">
+            <img class="collaboration-portrait" src="https://faithful-fables.vercel.app/assets/img/logo.jpeg" alt="Faithful Fables brand portrait" width="1254" height="1254" loading="lazy">
+            <div class="collaboration-copy"><p class="eyebrow">Website &amp; creative collaboration</p><h3 id="farhana-collaboration-title">Farhana × Faithful Fables</h3><p>I designed and developed Farhana’s Faithful Fables website. Our collaboration also extends into AI video and visual storytelling, showing how I work across both web and creative content.</p><a class="text-link" href="https://faithful-fables.vercel.app/" target="_blank" rel="noopener noreferrer">Explore the website <span class="arrow" aria-hidden="true">↗</span></a></div>
+            <div class="creator-stat"><strong>68.6K</strong><span>Farhana’s TikTok followers</span><a href="https://www.tiktok.com/@farhfaithfulfables" target="_blank" rel="noopener noreferrer">@farhfaithfulfables ↗</a><small>Creator audience figure · Updated 15 Dec 2026.<br>Follower counts can change.</small></div>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -630,5 +755,151 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       document.getElementById('copyright-year').textContent = String(new Date().getFullYear());
     })();
   </script>
+
+  <script>
+    (() => {
+      'use strict';
+      const section = document.getElementById('collaborations');
+      if (!section) return;
+      const minimumEmbedWidth = 328; // Avoid forcing the official player into undersized mobile columns.
+      const officialEmbedURL = 'https://www.instagram.com/embed.js';
+      let embedScriptPromise;
+
+      function loadInstagram() {
+        if (window.instgrm && window.instgrm.Embeds && typeof window.instgrm.Embeds.process === 'function') {
+          return Promise.resolve(window.instgrm.Embeds);
+        }
+        if (embedScriptPromise) return embedScriptPromise;
+        embedScriptPromise = new Promise((resolve, reject) => {
+          const script = document.createElement('script');
+          script.src = officialEmbedURL;
+          script.async = true;
+          const timeout = setTimeout(() => reject(new Error('Instagram did not respond.')), 12000);
+          script.addEventListener('load', () => {
+            clearTimeout(timeout);
+            const api = window.instgrm && window.instgrm.Embeds;
+            if (api && typeof api.process === 'function') resolve(api);
+            else reject(new Error('Instagram embed unavailable.'));
+          }, {once: true});
+          script.addEventListener('error', () => {
+            clearTimeout(timeout);
+            reject(new Error('Instagram embed unavailable.'));
+          }, {once: true});
+          document.head.append(script);
+        });
+        return embedScriptPromise;
+      }
+
+      section.querySelectorAll('[data-collab-reel]').forEach(media => {
+        const reel = media.dataset.collabReel;
+        const cover = media.querySelector('.collab-showcase-cover');
+        const mount = media.querySelector('.collab-showcase-embed');
+        const button = media.querySelector('.collab-showcase-load');
+        const status = media.querySelector('.collab-showcase-status');
+        const title = media.closest('article').querySelector('h3').textContent;
+        let sequence = 0;
+        let active = false;
+        let unavailable = false;
+        let timer;
+        let observer;
+        const fits = () => media.clientWidth >= minimumEmbedWidth;
+
+        function announce(message) {
+          status.textContent = message;
+          status.hidden = !message;
+        }
+
+        function close(message = '') {
+          sequence++;
+          active = false;
+          clearTimeout(timer);
+          if (observer) observer.disconnect();
+          mount.replaceChildren();
+          mount.hidden = true;
+          cover.hidden = false;
+          button.disabled = false;
+          button.textContent = 'Load Instagram embed';
+          button.setAttribute('aria-label', 'Load Instagram embed for ' + title);
+          button.setAttribute('aria-expanded', 'false');
+          button.hidden = unavailable || !fits();
+          announce(message);
+        }
+
+        function syncWidth() {
+          if (!fits() && active) {
+            const hadFocus = button === document.activeElement || mount.contains(document.activeElement);
+            close('Use View original reel or Watch on Instagram on this screen.');
+            if (hadFocus) cover.focus();
+          }
+          button.hidden = unavailable || !fits();
+        }
+
+        if ('ResizeObserver' in window) {
+          new ResizeObserver(syncWidth).observe(media);
+        } else {
+          window.addEventListener('resize', syncWidth);
+        }
+        syncWidth();
+
+        button.addEventListener('click', async () => {
+          if (active) { close(); return; }
+          if (!fits()) return;
+          const request = ++sequence;
+          active = true;
+          button.textContent = 'Cancel loading';
+          button.setAttribute('aria-label', 'Cancel loading Instagram embed for ' + title);
+          announce('Connecting to Instagram…');
+          const fail = () => {
+            if (request !== sequence) return;
+            const hadFocus = button === document.activeElement || mount.contains(document.activeElement);
+            unavailable = true;
+            close('Inline reel unavailable. You can still watch the original on Instagram.');
+            if (hadFocus) cover.focus();
+          };
+
+          try {
+            const embeds = await loadInstagram();
+            if (request !== sequence || !fits()) return;
+            // Instagram's supported embed markup. Attribution/caption are provided by Instagram.
+            const quote = document.createElement('blockquote');
+            quote.className = 'instagram-media';
+            quote.setAttribute('data-instgrm-permalink', reel);
+            quote.setAttribute('data-instgrm-version', '14');
+            quote.setAttribute('data-instgrm-captioned', '');
+            const link = document.createElement('a');
+            link.href = reel;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.textContent = 'View this reel on Instagram';
+            quote.append(link);
+            mount.append(quote);
+            mount.hidden = false;
+            cover.hidden = true;
+            button.setAttribute('aria-expanded', 'true');
+
+            const checkFrame = () => {
+              const frame = mount.querySelector('iframe');
+              if (!frame || request !== sequence) return;
+              clearTimeout(timer);
+              observer.disconnect();
+              frame.title = title + ' — Instagram reel';
+              button.textContent = 'Hide Instagram embed';
+              button.setAttribute('aria-label', 'Hide Instagram embed for ' + title);
+              // A cross-origin iframe can exist even if the reel itself is unavailable.
+              announce('If the reel does not display, use Watch on Instagram.');
+            };
+            observer = new MutationObserver(checkFrame);
+            observer.observe(mount, {childList: true, subtree: true});
+            timer = setTimeout(fail, 12000);
+            embeds.process();
+            checkFrame();
+          } catch (error) {
+            fail();
+          }
+        });
+      });
+    })();
+  </script>
+
 </body>
 </html>
